@@ -1,6 +1,15 @@
 # Newly Added
+
+**2025/11/22:**
+Just added for IP Search:
+- Query an instance of [C2 Live](https://github.com/YoNixNeXRo/C2Live)
+- Query Shodan
+  - If identified as Cobalt Strike also shows some of the cs config
+
+
+
 **2025/10/19:**
-Just added 
+Recently added 
 - LolBin 
 - LolDriver 
 - MITRE ATT&CK Enterprise
