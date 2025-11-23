@@ -21,11 +21,14 @@ Recently added
 - [ ] IP Addresses:
      - [X] ~~IP Whois~~
      - [X] ~~Abuse IP DB~~
-     - [X] ~~Virus Total~~
+     - [X] ~~Virus Total~~- Query Shodan
      - [X] ~~Alienvault OTX~~
      - [X] ~~Ability to check OTX if IP is in a pulse for specific contributors~~    	
      - [X] ~~OpenCTI Search Support~~
-     - [x] ~~C2Live Local Instance search~~
+     - [x] ~~[C2Live](https://github.com/YoNixNeXRo/C2Live) Local Instance search~~
+     - [x] ~~Shodan~~
+       - [x] ~~If identified as Cobalt Strike also shows some of the CS config.~~
+
 - [ ] Hashes:
      - [X] ~~Virus Total~~
      - [X] ~~OpenCTI Search Support~~
